@@ -1,0 +1,13 @@
+interface:
+  display_name: 应用数理统计·九步学习法
+  short_description: 按九步讲解应用数理统计，从题意和概念推导到标准解答与图像串联
+  default_prompt: 用 $learn-applied-statistics 按九步讲解这道统计题，最后用图像串联解题思路。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
